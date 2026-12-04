@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>nextesy onboarding concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="show-hints">
+  <header class="concept-bar">
+    <div class="concept-bar__title">AI-first “Getting started” <span>· concept for nextesy</span></div>
+    <div class="concept-bar__actions">
+      <button class="concept-bar__restart" type="button" data-action="show-disclaimer">Disclaimer</button>
+      <label class="hint-switch"><input type="checkbox" id="hints-toggle" checked> Hints</label>
+      <button class="concept-bar__restart" type="button" data-action="restart">Restart flow</button>
+      <div class="segmented" role="group" aria-label="Compare with the current app">
+        <button type="button" data-view="before" aria-pressed="false">Before</button>
+        <button type="button" data-view="after" aria-pressed="true">After</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="stage">
+    <figure class="before-view" hidden>
+      <img src="assets/before-fiscal-year.png" alt="The current nextesy app: Fiscal Year page with the old Getting started checklist, 0 of 4">
+      <figcaption>Current app: the “Getting started” checklist asks for a logo, payment details, a customer and an invoice. No AI step.</figcaption>
+    </figure>
+
+    <div class="app" id="app">
+      <nav class="rail" aria-label="Modules">
+        <div class="rail__wordmark">nextesy</div>
+        <a class="rail__item is-active" href="#" data-noop><span class="rail__icon" data-icon="grid"></span>Accounting</a>
+        <a class="rail__item" href="#" data-noop><span class="rail__icon" data-icon="folder"></span>DMS</a>
+        <a class="rail__item" href="#" data-noop><span class="rail__icon" data-icon="bank"></span>Bank</a>
+        <a class="rail__item" href="#" data-noop><span class="rail__icon" data-icon="users"></span>CRM</a>
+        <a class="rail__item" href="#" data-noop><span class="rail__icon" data-icon="wallet"></span>Payroll</a>
+        <a class="rail__item rail__item--bottom" href="#" data-noop><span class="rail__icon" data-icon="settings"></span>Settings</a>
+      </nav>
+
+      <div class="app__body">
+        <div class="trial-banner">
+          <p><span class="trial-banner__icon">i</span><span>You have <strong>14 days left</strong> in your Plus trial.</span></p>
+          <div class="trial-banner__actions">
+            <button class="button button--ghost" type="button" data-noop>Manage plan</button>
+            <button class="button button--primary" type="button" data-noop>Start subscription</button>
+          </div>
+        </div>
+
+        <div class="app__columns">
+          <aside class="sidebar" id="sidebar"></aside>
+          <div class="workspace">
+            <div class="topbar">
+              <label class="search">
+                <span class="search__icon" data-icon="search"></span>
+                <input type="text" placeholder="Search for anything" aria-label="Search">
+                <kbd>Ctrl+K</kbd>
+              </label>
+              <div class="topbar__right">
+                <button class="icon-button" type="button" aria-label="Help" data-noop>?</button>
+                <span class="avatar">JO</span>
+              </div>
+            </div>
+            <div class="content" id="content"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="overlay" id="overlay" hidden></div>
+    </div>
+  </main>
+
+  <footer class="concept-footer">Concept prototype by Max Alexandrov · not affiliated with nextesy AG</footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

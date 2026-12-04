@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="520" viewBox="0 0 360 520" font-family="Helvetica, Arial, sans-serif">
+  <rect width="360" height="520" fill="#ffffff"/>
+  <rect x="0" y="0" width="360" height="8" fill="#1d4e9e"/>
+  <text x="28" y="56" font-size="22" font-weight="700" fill="#1d4e9e">Digitec Galaxus AG</text>
+  <text x="28" y="78" font-size="11" fill="#555">Sample Street 1 · 8000 Zürich</text>
+  <text x="28" y="94" font-size="11" fill="#555">VAT no. CHE-000.000.000 (sample)</text>
+  <text x="28" y="138" font-size="16" font-weight="700" fill="#111">Invoice 41 220 873</text>
+  <text x="28" y="160" font-size="11" fill="#555">Date: 02.12.2026</text>
+  <text x="332" y="160" font-size="11" fill="#555" text-anchor="end">Customer: Demo Company AG</text>
+  <line x1="28" y1="186" x2="332" y2="186" stroke="#ddd"/>
+  <text x="28" y="210" font-size="11" font-weight="700" fill="#333">Item</text>
+  <text x="332" y="210" font-size="11" font-weight="700" fill="#333" text-anchor="end">CHF</text>
+  <text x="28" y="236" font-size="12" fill="#111">Logitech MX Keys S keyboard</text>
+  <text x="332" y="236" font-size="12" fill="#111" text-anchor="end">119.00</text>
+  <text x="28" y="260" font-size="12" fill="#111">Logitech MX Master 3S mouse</text>
+  <text x="332" y="260" font-size="12" fill="#111" text-anchor="end">99.00</text>
+  <text x="28" y="284" font-size="12" fill="#111">USB-C hub, 7 ports</text>
+  <text x="332" y="284" font-size="12" fill="#111" text-anchor="end">31.00</text>
+  <line x1="28" y1="306" x2="332" y2="306" stroke="#ddd"/>
+  <text x="28" y="330" font-size="11" fill="#555">Net amount</text>
+  <text x="332" y="330" font-size="11" fill="#555" text-anchor="end">230.34</text>
+  <text x="28" y="350" font-size="11" fill="#555">VAT 8.1%</text>
+  <text x="332" y="350" font-size="11" fill="#555" text-anchor="end">18.66</text>
+  <text x="28" y="384" font-size="16" font-weight="700" fill="#111">Total CHF</text>
+  <text x="332" y="384" font-size="16" font-weight="700" fill="#111" text-anchor="end">249.00</text>
+  <rect x="28" y="414" width="304" height="40" rx="6" fill="#eef3fb"/>
+  <text x="44" y="439" font-size="11" fill="#1d4e9e">Paid by debit card · 02.12.2026</text>
+  <text x="180" y="496" font-size="10" fill="#999" text-anchor="middle">Sample receipt for a design concept</text>
+</svg>

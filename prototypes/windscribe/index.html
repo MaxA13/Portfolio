@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Windscribe free tier concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&family=Comfortaa:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="mobile-bar" aria-label="Prototype controls">
+    <button type="button" class="mobile-bar__step" data-action="previous-screen" aria-label="Previous screen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <button type="button" class="mobile-bar__title" id="screens-menu-button" data-action="open-screens-menu" aria-expanded="false" aria-controls="concept-bar">
+      <span class="mobile-bar__count" id="mobile-bar-count"></span>
+      <span class="mobile-bar__label" id="mobile-bar-label"></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+    </button>
+    <button type="button" class="mobile-bar__step" data-action="next-screen" aria-label="Next screen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <div class="segmented mobile-bar__views" role="group" aria-label="Compare with the current app">
+      <button type="button" data-view="before">Before</button>
+      <button type="button" data-view="after">After</button>
+    </div>
+  </nav>
+  <div class="screens-scrim" data-action="close-screens-menu" hidden></div>
+
+  <header class="concept-bar" id="concept-bar" aria-label="Concept controls">
+    <div class="concept-bar__sheet-head">
+      <span class="concept-bar__grip" aria-hidden="true"></span>
+      <h2>Screens</h2>
+      <button type="button" class="concept-bar__close" data-action="close-screens-menu" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="concept-bar__title">Free tier: running out of data <span>· concept for Windscribe</span></div>
+    <nav class="steps" aria-label="Screens">
+      <button type="button" data-screen="home">1 Data meter</button>
+      <button type="button" data-screen="warn">2 Heads-up</button>
+      <button type="button" data-screen="cap">3 Cap reached</button>
+      <button type="button" data-screen="paywall">4 Paywall</button>
+      <button type="button" data-screen="restrictive" data-short-label="Network block">5 Restrictive network</button>
+      <button type="button" data-screen="ring" data-short-label="Data ring" class="steps__concept">6 Home · Concept B</button>
+      <button type="button" data-screen="vpn" data-short-label="VPN conflict">7 VPN permission</button>
+      <button type="button" data-screen="account">8 Account type</button>
+    </nav>
+    <div class="screen-controls" id="screen-controls"></div>
+    <div class="concept-bar__actions">
+      <a class="pdf-link" href="windscribe_free_tier_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        Review (PDF)<span class="visually-hidden">, opens in a new tab</span>
+      </a>
+      <button class="text-button" type="button" data-action="show-disclaimer">Disclaimer</button>
+      <label class="switch"><input type="checkbox" id="hints-toggle" checked> Hints</label>
+      <label class="switch"><input type="checkbox" id="promo-toggle" checked> Promo running</label>
+      <div class="segmented" role="group" aria-label="Compare with the current app">
+        <button type="button" data-view="before">Before</button>
+        <button type="button" data-view="after">After</button>
+        <button type="button" data-view="compare">Side by side</button>
+      </div>
+    </div>
+    <p class="concept-bar__finding" id="finding-mobile"></p>
+    <p class="concept-bar__credit">Concept prototype by Max Alexandrov · not affiliated with Windscribe</p>
+  </header>
+
+  <main class="stage" id="stage">
+    <figure class="device device--before" id="device-before">
+      <div class="phone"><img id="before-image" alt=""></div>
+      <figcaption>Current app (Android, Dec 2026)</figcaption>
+    </figure>
+    <figure class="device device--after" id="device-after">
+      <div class="phone" id="phone"></div>
+      <figcaption>Concept</figcaption>
+    </figure>
+  </main>
+
+  <p class="finding" id="finding"></p>
+
+  <footer class="credit">Concept prototype by Max Alexandrov · not affiliated with Windscribe</footer>
+
+  <div class="overlay" id="disclaimer" hidden>
+    <div class="disclaimer" role="dialog" aria-modal="true" aria-labelledby="disclaimer-title">
+      <div class="eyebrow">Design concept · demonstration only</div>
+      <h2 id="disclaimer-title">Before you start</h2>
+      <p class="disclaimer__compact">An independent concept by Max Alexandrov, not made or endorsed by Windscribe. All data is fictional: nothing connects, nothing is sent or paid. Prices are copied from the public app (Dec 4, 2026) for comparison. Names belong to their owners. <strong>A green glow means you can tap it.</strong> Switch screens and Before / After in the bar at the bottom.</p>
+      <p class="disclaimer__desktop-tip">Best viewed on a desktop: there you can see the current app and the concept side by side.</p>
+      <p class="disclaimer__lead">This is an independent, unsolicited design concept by Max Alexandrov. It is not made, endorsed or approved by Windscribe, and it is not part of the Windscribe app.</p>
+      <ul class="disclaimer__list">
+        <li><strong>Fictional data.</strong> Data usage, IP addresses, dates, reminders and email addresses are made up for this demo.</li>
+        <li><strong>Nothing is real.</strong> No VPN connects. No email is sent, no payment is made, and no data is stored or processed. Every button only shows how the flow could work.</li>
+        <li><strong>Prices for comparison.</strong> Plan prices and the Cyber Monday offer are copied from the public Android app and its News Feed on Dec 4, 2026. They may have changed since.</li>
+        <li><strong>Names and marks.</strong> “Windscribe” and all other names belong to their owners. No Windscribe logo, artwork, code or internal material is used. The “Before” view shows screenshots of the public Android app, for comparison.</li>
+      </ul>
+      <div class="disclaimer__tip">
+        <span class="disclaimer__chip" aria-hidden="true">Example</span>
+        <p><strong>A soft green glow means you can click it.</strong> Only glowing controls work in this demo. Turn the glow off with “Hints” at the top. Use the steps at the top to jump between screens, and “Before / After” to compare with the current app.</p>
+      </div>
+      <div class="disclaimer__footer">
+        <span class="disclaimer__contact"><a href="windscribe_free_tier_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">Read the full review (PDF, 9 pages)<span class="visually-hidden">, opens in a new tab</span></a><br>Questions or a takedown request:<br>alexandrovlab@gmail.com</span>
+        <button type="button" class="button button--primary disclaimer__accept" data-action="accept-disclaimer"><span class="disclaimer__accept-desktop">I understand, view the concept</span><span class="disclaimer__accept-mobile">I understand, watch anyway</span></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

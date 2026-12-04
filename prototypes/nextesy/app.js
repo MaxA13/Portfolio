@@ -583,7 +583,7 @@ function renderDisclaimer() {
         <p><strong>A soft purple glow means you can click it.</strong> Only glowing controls work in this demo. Other buttons show a short note. Turn the glow off with “Hints” at the top right.</p>
       </div>
       <div class="modal__footer">
-        <span class="modal__time">Questions or a takedown request: alexandrovlab@gmail.com</span>
+        <span class="disclaimer__contact"><a href="nextesy_trial_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">Read the full review (PDF, 9 pages)<span class="visually-hidden">, opens in a new tab</span></a><br>Questions or a takedown request:<br>alexandrovlab@gmail.com</span>
         <button type="button" class="button button--primary button--large" data-action="accept-disclaimer" data-primary-modal>I understand, view the concept</button>
       </div>
     </div>`;
@@ -810,6 +810,7 @@ document.addEventListener("click", (event) => {
 });
 
 document.addEventListener("keydown", (event) => {
+  if (document.body.classList.contains("is-gated")) return;
   if (event.key === "Escape") {
     if (state.lightboxUrl) return setState({ lightboxUrl: null });
     if (state.isDropdownOpen) return setState({ isDropdownOpen: false });

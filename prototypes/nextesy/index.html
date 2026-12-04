@@ -11,9 +11,57 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="show-hints">
+  <section class="mobile-gate" id="mobile-gate" hidden aria-labelledby="mobile-gate-title">
+    <div class="mobile-gate__inner">
+      <div class="mobile-gate__brand">nextesy <span>· onboarding concept</span></div>
+      <div class="mobile-gate__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>
+      </div>
+      <h1 id="mobile-gate-title">This concept is a desktop app.</h1>
+      <p class="mobile-gate__lead">Best viewed on a laptop. Here is a quick look at the flow in the meantime.</p>
+      <button type="button" class="button button--primary button--large mobile-gate__copy" id="copy-link">Send me the link</button>
+      <p class="mobile-gate__hint" id="copy-link-status" role="status">Copies the link, so you can open it on your laptop.</p>
+
+      <div class="gallery" id="gallery" aria-roledescription="carousel" aria-label="The 5 screens of the flow">
+        <figure class="gallery__slide" aria-roledescription="slide" aria-label="1 of 5">
+          <img src="assets/steps/step-0-welcome.jpg" width="1440" height="900" alt="Prototype screen: Welcome">
+          <figcaption><strong>Welcome</strong>Pick what nextesy should do first. Bookkeeping is recommended.</figcaption>
+        </figure>
+        <figure class="gallery__slide" aria-roledescription="slide" aria-label="2 of 5">
+          <img src="assets/steps/step-1-connect-bank.jpg" width="1440" height="900" alt="Prototype screen: 1. Connect your bank" loading="lazy">
+          <figcaption><strong>1. Connect your bank</strong>Connect a Swiss bank, or try it with demo data.</figcaption>
+        </figure>
+        <figure class="gallery__slide" aria-roledescription="slide" aria-label="3 of 5">
+          <img src="assets/steps/step-2-ai-reads-receipt.jpg" width="1440" height="900" alt="Prototype screen: 2. Drop one receipt" loading="lazy">
+          <figcaption><strong>2. Drop one receipt</strong>The AI reads it, finds the payment and suggests a booking, step by step.</figcaption>
+        </figure>
+        <figure class="gallery__slide" aria-roledescription="slide" aria-label="4 of 5">
+          <img src="assets/steps/step-3-review-approve.jpg" width="1440" height="900" alt="Prototype screen: 3. Review and approve" loading="lazy">
+          <figcaption><strong>3. Review and approve</strong>See the confidence and the reason, then approve with one click.</figcaption>
+        </figure>
+        <figure class="gallery__slide" aria-roledescription="slide" aria-label="5 of 5">
+          <img src="assets/steps/step-4-finished.jpg" width="1440" height="900" alt="Prototype screen: 4. Done" loading="lazy">
+          <figcaption><strong>4. Done</strong>See the time saved per month and what to do next.</figcaption>
+        </figure>
+      </div>
+      <div class="gallery__dots" id="gallery-dots"><button type="button" class="gallery__dot" aria-label="Show screen 1" aria-current="true"></button><button type="button" class="gallery__dot" aria-label="Show screen 2"></button><button type="button" class="gallery__dot" aria-label="Show screen 3"></button><button type="button" class="gallery__dot" aria-label="Show screen 4"></button><button type="button" class="gallery__dot" aria-label="Show screen 5"></button></div>
+      <p class="gallery__swipe-hint">Swipe to see all 5 screens</p>
+
+      <a class="pdf-link mobile-gate__pdf" href="nextesy_trial_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        Read the full review (PDF, 9 pages)<span class="visually-hidden">, opens in a new tab</span>
+      </a>
+      <p class="mobile-gate__note">Independent design concept by Max Alexandrov. Fictional data. Not affiliated with nextesy AG.</p>
+      <button type="button" class="mobile-gate__open" id="open-anyway">Open anyway</button>
+    </div>
+  </section>
   <header class="concept-bar">
     <div class="concept-bar__title">AI-first “Getting started” <span>· concept for nextesy</span></div>
     <div class="concept-bar__actions">
+      <a class="pdf-link" href="nextesy_trial_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+        Review (PDF)<span class="visually-hidden">, opens in a new tab</span>
+      </a>
       <button class="concept-bar__restart" type="button" data-action="show-disclaimer">Disclaimer</button>
       <label class="hint-switch"><input type="checkbox" id="hints-toggle" checked> Hints</label>
       <button class="concept-bar__restart" type="button" data-action="restart">Restart flow</button>
@@ -76,6 +124,7 @@
   <footer class="concept-footer">Concept prototype by Max Alexandrov · not affiliated with nextesy AG</footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="mobile-gate.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

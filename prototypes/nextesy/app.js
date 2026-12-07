@@ -583,7 +583,7 @@ function renderDisclaimer() {
         <p><strong>A soft purple glow means you can click it.</strong> Only glowing controls work in this demo. Other buttons show a short note. Turn the glow off with “Hints” at the top right.</p>
       </div>
       <div class="modal__footer">
-        <span class="disclaimer__contact"><a href="nextesy_trial_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">Read the full review (PDF, 9 pages)<span class="visually-hidden">, opens in a new tab</span></a><br>Questions or a takedown request:<br>alexandrovlab@gmail.com</span>
+        <span class="disclaimer__contact"><a href="nextesy_trial_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">Read the full review (PDF, 9 pages)<span class="visually-hidden">, opens in a new tab</span></a><br><a href="https://codexlab.vip/#contact" target="_blank" rel="noopener">Contact me on codexlab.vip<span class="visually-hidden">, opens in a new tab</span></a><br>Questions or a takedown request:<br>alexandrovlab@gmail.com</span>
         <button type="button" class="button button--primary button--large" data-action="accept-disclaimer" data-primary-modal>I understand, view the concept</button>
       </div>
     </div>`;

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Permut handover concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261207b">
+</head>
+<body>
+  <nav class="mobile-bar" aria-label="Prototype controls">
+    <button type="button" class="mobile-bar__step" data-action="previous-screen" aria-label="Previous screen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <button type="button" class="mobile-bar__title" id="screens-menu-button" data-action="open-screens-menu" aria-expanded="false" aria-controls="concept-bar">
+      <span class="mobile-bar__count" id="mobile-bar-count"></span>
+      <span class="mobile-bar__label" id="mobile-bar-label"></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+    </button>
+    <button type="button" class="mobile-bar__step" data-action="next-screen" aria-label="Next screen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <div class="segmented mobile-bar__views" role="group" aria-label="Compare with the current widget">
+      <button type="button" data-view="before">Before</button>
+      <button type="button" data-view="after">After</button>
+    </div>
+  </nav>
+  <div class="screens-scrim" data-action="close-screens-menu" hidden></div>
+
+  <header class="concept-bar" id="concept-bar" aria-label="Concept controls">
+    <div class="concept-bar__sheet-head">
+      <span class="concept-bar__grip" aria-hidden="true"></span>
+      <h2>Screens</h2>
+      <button type="button" class="concept-bar__close" data-action="close-screens-menu" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="concept-bar__top">
+      <div class="concept-bar__title"><span class="wordmark">permut</span> When the agent can't help <span class="concept-bar__subtitle">· concept</span></div>
+      <div class="concept-bar__actions">
+        <a class="pdf-link" href="permut_agent_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+          Review (PDF)<span class="visually-hidden">, opens in a new tab</span>
+        </a>
+        <a class="pdf-link" href="https://codexlab.vip/#contact" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Contact me<span class="visually-hidden">, opens in a new tab</span>
+        </a>
+        <button class="text-button" type="button" data-action="show-disclaimer">Disclaimer</button>
+        <label class="switch"><input type="checkbox" id="hints-toggle" checked> Hints</label>
+        <div class="segmented concept-bar__views" role="group" aria-label="Compare with the current widget">
+          <button type="button" data-view="before">Before</button>
+          <button type="button" data-view="after">After</button>
+          <button type="button" data-view="compare">Side by side</button>
+        </div>
+      </div>
+    </div>
+    <nav class="steps" aria-label="Screens">
+      <div class="steps__group">
+        <span class="steps__label">Shopper · mobile</span>
+        <button type="button" data-screen="redirect" data-short-label="Off-topic">1 Off-topic message</button>
+        <button type="button" data-screen="failed" data-short-label="Failed reply">2 Failed reply</button>
+        <button type="button" data-screen="handover">3 Handover</button>
+        <button type="button" data-screen="cart" data-short-label="Price & cart">4 Price &amp; cart</button>
+        <button type="button" data-screen="start" data-short-label="Suggestions">5 Suggestions</button>
+      </div>
+      <div class="steps__group">
+        <span class="steps__label">Brand manager · desktop</span>
+        <button type="button" data-screen="overview">6 Overview</button>
+        <button type="button" data-screen="inbox">7 Needs you</button>
+        <button type="button" data-screen="review" data-short-label="Review">8 Review a chat</button>
+        <button type="button" data-screen="teach" data-short-label="Teach">9 Teach the agent</button>
+        <button type="button" data-screen="checks" data-short-label="Checks">10 Store checks</button>
+      </div>
+    </nav>
+    <div class="screen-controls" id="screen-controls"></div>
+    <p class="concept-bar__finding" id="finding-mobile"></p>
+    <p class="concept-bar__credit">Concept prototype by Max Alexandrov · not affiliated with Permut</p>
+  </header>
+
+  <div class="stage-header">
+    <p class="finding" id="finding" aria-live="polite"></p>
+    <div class="stage-actions" id="stage-actions"></div>
+  </div>
+
+  <main class="stage" id="stage">
+    <figure class="device device--before" id="device-before">
+      <div class="before-shot"><img id="before-image" alt=""></div>
+      <figcaption id="before-caption">Current widget (scuffers.com, 5 Dec 2026)</figcaption>
+    </figure>
+    <figure class="device device--after" id="device-after">
+      <div class="phone" id="phone"></div>
+      <figcaption>Concept</figcaption>
+    </figure>
+    <div class="dashboard-frame" id="dashboard"></div>
+
+    <section class="mobile-gate" id="mobile-gate" hidden aria-labelledby="mobile-gate-title">
+      <div class="mobile-gate__inner">
+        <div class="mobile-gate__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>
+        </div>
+        <h1 id="mobile-gate-title">The brand dashboard is best on desktop.</h1>
+        <p class="mobile-gate__lead">Here is a quick look at the five screens. The shopper chat works on your phone: use ‹ › below.</p>
+        <button type="button" class="button button--primary mobile-gate__copy" id="copy-link">Send me the link</button>
+        <p class="mobile-gate__hint" id="copy-link-status" role="status">Copies the link, so you can open it on your laptop.</p>
+        <div class="gallery" id="gallery" aria-roledescription="carousel" aria-label="The 5 dashboard screens">
+          <figure class="gallery__slide" aria-roledescription="slide" aria-label="1 of 5">
+            <img src="assets/dashboard/06-overview.jpg" width="1440" height="900" alt="Dashboard screen: Overview">
+            <figcaption><strong>Overview</strong>Resolution rate over time, with an alert when chats stop without a reply.</figcaption>
+          </figure>
+          <figure class="gallery__slide" aria-roledescription="slide" aria-label="2 of 5">
+            <img src="assets/dashboard/07-needs-you.jpg" width="1440" height="900" alt="Dashboard screen: Needs you" loading="lazy">
+            <figcaption><strong>Needs you</strong>The chats the agent couldn't resolve, grouped by reason.</figcaption>
+          </figure>
+          <figure class="gallery__slide" aria-roledescription="slide" aria-label="3 of 5">
+            <img src="assets/dashboard/08-review.jpg" width="1440" height="900" alt="Dashboard screen: Review a chat" loading="lazy">
+            <figcaption><strong>Review a chat</strong>See where the agent stopped, and how a person answered.</figcaption>
+          </figure>
+          <figure class="gallery__slide" aria-roledescription="slide" aria-label="4 of 5">
+            <img src="assets/dashboard/09-teach.jpg" width="1440" height="900" alt="Dashboard screen: Teach the agent" loading="lazy">
+            <figcaption><strong>Teach the agent</strong>Turn the support team's reply into an answer, in one click.</figcaption>
+          </figure>
+          <figure class="gallery__slide" aria-roledescription="slide" aria-label="5 of 5">
+            <img src="assets/dashboard/10-checks.jpg" width="1440" height="900" alt="Dashboard screen: Store checks" loading="lazy">
+            <figcaption><strong>Store checks</strong>Chat prices that differ from checkout, and suggestions that expired.</figcaption>
+          </figure>
+        </div>
+        <div class="gallery__dots"><button type="button" class="gallery__dot" aria-label="Show screen 1" aria-current="true"></button><button type="button" class="gallery__dot" aria-label="Show screen 2"></button><button type="button" class="gallery__dot" aria-label="Show screen 3"></button><button type="button" class="gallery__dot" aria-label="Show screen 4"></button><button type="button" class="gallery__dot" aria-label="Show screen 5"></button></div>
+        <p class="gallery__swipe-hint">Swipe to see all 5 screens</p>
+        <a class="pdf-link mobile-gate__pdf" href="permut_agent_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+          Read the full review (PDF, 9 pages)<span class="visually-hidden">, opens in a new tab</span>
+        </a>
+        <a class="pdf-link mobile-gate__pdf mobile-gate__contact" href="https://codexlab.vip/#contact" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Contact me<span class="visually-hidden">, opens in a new tab</span>
+        </a>
+        <button type="button" class="mobile-gate__open" id="open-anyway">Open the dashboard anyway</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="credit">Concept prototype by Max Alexandrov · not affiliated with Permut</footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="overlay" id="disclaimer" hidden>
+    <div class="disclaimer" role="dialog" aria-modal="true" aria-labelledby="disclaimer-title">
+      <div class="eyebrow">Design concept · demonstration only</div>
+      <h2 id="disclaimer-title">Before you start</h2>
+      <p class="disclaimer__compact">An independent concept by Max Alexandrov, not made or endorsed by Permut or Scuffers. All data is fictional: no message is sent and nothing is bought. Names belong to their owners. <strong>A green glow means you can tap it.</strong> Switch screens and Before / After in the bar at the bottom.</p>
+      <p class="disclaimer__lead">This is an independent, unsolicited design concept by Max Alexandrov. It is not made, endorsed or approved by Permut or by Scuffers.</p>
+      <ul class="disclaimer__list">
+        <li><strong>Fictional data.</strong> Conversations, products, prices, order numbers, names, email addresses and all dashboard numbers are made up for this demo. Scuffers is the example store because its story is on Permut's public customers page.</li>
+        <li><strong>Nothing is real.</strong> No agent answers, no email is sent, nothing goes into a cart. Every button only shows how the flow could work.</li>
+        <li><strong>"Before" screenshots.</strong> They come from my own shopper test of the public chat on scuffers.com on 5 Dec 2026.</li>
+        <li><strong>Names and marks.</strong> "Permut", "Scuffers" and all other names belong to their owners. No logos, artwork, code or internal material are used.</li>
+      </ul>
+      <div class="disclaimer__tip">
+        <span class="disclaimer__chip" aria-hidden="true">Example</span>
+        <p><strong>A soft green glow means you can click it.</strong> Only glowing controls work in this demo. Turn the glow off with "Hints" at the top. The bar at the top has the shopper chat (screens 1–5) and the brand dashboard (screens 6–10).</p>
+      </div>
+      <div class="disclaimer__footer">
+        <span class="disclaimer__contact"><a href="permut_agent_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">Read the full review (PDF, 9 pages)<span class="visually-hidden">, opens in a new tab</span></a><br><a href="https://codexlab.vip/#contact" target="_blank" rel="noopener">Contact me on codexlab.vip<span class="visually-hidden">, opens in a new tab</span></a><br>Questions or a takedown request:<br>alexandrovlab@gmail.com</span>
+        <button type="button" class="button button--primary disclaimer__accept" data-action="accept-disclaimer"><span class="disclaimer__accept-desktop">I understand, view the concept</span><span class="disclaimer__accept-mobile">I understand, view it</span></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=20261207b"></script>
+  <script src="mobile-gate.js?v=20261207b"></script>
+</body>
+</html>

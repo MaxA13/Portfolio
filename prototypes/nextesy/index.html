@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261207">
 </head>
 <body class="show-hints">
   <section class="mobile-gate" id="mobile-gate" hidden aria-labelledby="mobile-gate-title">
@@ -51,6 +51,10 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
         Read the full review (PDF, 9 pages)<span class="visually-hidden">, opens in a new tab</span>
       </a>
+      <a class="pdf-link mobile-gate__pdf mobile-gate__contact" href="https://codexlab.vip/#contact" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Contact me<span class="visually-hidden">, opens in a new tab</span>
+      </a>
       <p class="mobile-gate__note">Independent design concept by Max Alexandrov. Fictional data. Not affiliated with nextesy AG.</p>
       <button type="button" class="mobile-gate__open" id="open-anyway">Open anyway</button>
     </div>
@@ -61,6 +65,10 @@
       <a class="pdf-link" href="nextesy_trial_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
         Review (PDF)<span class="visually-hidden">, opens in a new tab</span>
+      </a>
+      <a class="pdf-link" href="https://codexlab.vip/#contact" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Contact me<span class="visually-hidden">, opens in a new tab</span>
       </a>
       <button class="concept-bar__restart" type="button" data-action="show-disclaimer">Disclaimer</button>
       <label class="hint-switch"><input type="checkbox" id="hints-toggle" checked> Hints</label>
@@ -124,7 +132,7 @@
   <footer class="concept-footer">Concept prototype by Max Alexandrov · not affiliated with nextesy AG</footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="mobile-gate.js"></script>
-  <script src="app.js"></script>
+  <script src="mobile-gate.js?v=20261207"></script>
+  <script src="app.js?v=20261207"></script>
 </body>
 </html>

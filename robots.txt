@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /prototypes/*.pdf$
+Disallow: /prototypes/*/assets/
 
 Sitemap: https://codexlab.vip/sitemap.xml

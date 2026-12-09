@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Loops AI: closing the loop, concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261209d">
+</head>
+<body>
+  <nav class="mobile-bar" aria-label="Prototype controls">
+    <button type="button" class="mobile-bar__step" data-action="previous-screen" aria-label="Previous screen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <button type="button" class="mobile-bar__title" id="screens-menu-button" data-action="open-screens-menu" aria-expanded="false" aria-controls="concept-bar">
+      <span class="mobile-bar__count" id="mobile-bar-count"></span>
+      <span class="mobile-bar__label" id="mobile-bar-label"></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+    </button>
+    <button type="button" class="mobile-bar__step" data-action="next-screen" aria-label="Next screen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <div class="segmented mobile-bar__views" role="group" aria-label="Compare with today's chat">
+      <button type="button" data-view="before">Before</button>
+      <button type="button" data-view="after">After</button>
+    </div>
+  </nav>
+  <div class="screens-scrim" data-action="close-screens-menu" hidden></div>
+
+  <header class="concept-bar" id="concept-bar" aria-label="Concept controls">
+    <div class="concept-bar__sheet-head">
+      <span class="concept-bar__grip" aria-hidden="true"></span>
+      <h2>Screens</h2>
+      <button type="button" class="concept-bar__close" data-action="close-screens-menu" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="concept-bar__top">
+      <div class="concept-bar__title"><span class="wordmark">loops</span> Closing the loop on a live store <span class="concept-bar__subtitle">· concept</span></div>
+      <div class="concept-bar__actions">
+        <a class="bar-link" href="loops_agent_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+          Review (PDF)<span class="visually-hidden">, opens in a new tab</span>
+        </a>
+        <a class="bar-link" href="https://codexlab.vip/#contact" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Contact me<span class="visually-hidden">, opens in a new tab</span>
+        </a>
+        <button class="text-button" type="button" data-action="show-disclaimer">Disclaimer</button>
+        <label class="switch"><input type="checkbox" id="hints-toggle" checked> Hints</label>
+        <div class="segmented concept-bar__views" role="group" aria-label="Compare with today's chat">
+          <button type="button" data-view="before">Before</button>
+          <button type="button" data-view="after">After</button>
+          <button type="button" data-view="compare">Side by side</button>
+        </div>
+      </div>
+    </div>
+    <nav class="steps" aria-label="Screens">
+      <div class="steps__group">
+        <span class="steps__label">Shopper chat</span>
+        <button type="button" data-screen="price" data-short-label="Price">1 Price</button>
+        <button type="button" data-screen="language" data-short-label="Language">2 Language</button>
+        <button type="button" data-screen="limits" data-short-label="Limits">3 Limits</button>
+        <button type="button" data-screen="size" data-short-label="Size and stock">4 Size and stock</button>
+        <button type="button" data-screen="human" data-short-label="A human">5 A human</button>
+      </div>
+      <div class="steps__group">
+        <span class="steps__label">Brand · desktop</span>
+        <button type="button" data-screen="brand" data-short-label="Answer health">6 Answer health</button>
+      </div>
+    </nav>
+    <div class="screen-controls" id="screen-controls"></div>
+    <p class="concept-bar__finding" id="finding-mobile"></p>
+    <p class="concept-bar__credit">Independent concept by Max Alexandrov · not affiliated with or endorsed by Loops AI</p>
+  </header>
+
+  <div class="stage-header">
+    <p class="finding" id="finding" aria-live="polite"></p>
+    <div class="stage-actions" id="stage-actions"></div>
+  </div>
+
+  <main class="stage" id="stage">
+    <figure class="page-panel" id="page-panel">
+      <div class="store-page" id="store-page"></div>
+      <figcaption>On the store page</figcaption>
+    </figure>
+    <figure class="device device--before" id="device-before">
+      <div class="widget widget--before" id="widget-before"></div>
+      <figcaption id="before-caption"></figcaption>
+    </figure>
+    <figure class="device device--after" id="device-after">
+      <div class="widget" id="widget-after"></div>
+      <figcaption>Concept</figcaption>
+    </figure>
+    <div class="dashboard-frame" id="dashboard"></div>
+
+    <section class="mobile-gate" id="mobile-gate" hidden aria-labelledby="mobile-gate-title">
+      <h1 id="mobile-gate-title">This screen is best on desktop.</h1>
+      <p>It is a view for the brand team. Here is how it looks. The shopper chat (screens 1–5) works on your phone: use ‹ › below.</p>
+      <img src="assets/brand-answer-health.jpg" width="1440" height="900" alt="Brand screen 'Answer health': four cards. Price mismatches between chat and product page, answers in the wrong language, replies that are not about shopping, and product names that disagree with the fabric. Each card has one button to fix it.">
+      <button type="button" class="button button--primary" id="copy-link">Copy the link for your laptop</button>
+      <p class="mobile-gate__status" id="copy-link-status" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="credit">Independent concept by Max Alexandrov · not affiliated with or endorsed by Loops AI · fictional test data, tested 9 Dec 2026 · <button type="button" class="credit__link" data-action="show-disclaimer">Disclaimer</button></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="overlay" id="disclaimer" hidden>
+    <div class="disclaimer" role="dialog" aria-modal="true" aria-labelledby="disclaimer-title">
+      <div class="eyebrow">Independent design concept · demonstration only</div>
+      <h2 id="disclaimer-title">Before you start</h2>
+      <p class="disclaimer__lead">This is an independent, unsolicited design concept by Max Alexandrov, product designer, design engineer and UX strategist. It is not made, sponsored, endorsed or approved by Loops AI or by any store that uses it, and I have no business relationship with Loops AI.</p>
+      <div class="disclaimer__body">
+        <h3>Where it comes from</h3>
+        <ul class="disclaimer__list">
+          <li>I used the <strong>Loops shopping assistant</strong> as a normal shopper on a live fashion store, on <strong>9 Dec 2026</strong>. I asked questions in the chat and looked at product pages. I did not log in, order or pay.</li>
+          <li>What I describe is <strong>what I saw in that session</strong>. It may differ on other stores, in other languages or in a newer version. Loops may have changed since.</li>
+          <li>The explanations are <strong>my professional observations and opinions</strong>, based on hands-on testing. They are not statements about Loops AI's company, team or intentions.</li>
+          <li>I did no security testing, used no hidden or non-public parts of the product and copied no code. "Before" replies follow my own test session.</li>
+        </ul>
+        <h3>What you see</h3>
+        <ul class="disclaimer__list">
+          <li><strong>Fictional store and data.</strong> "Corvane", its shirts, prices, policies, phone number, people and email addresses are made up. Any match is a coincidence. No customer data is used.</li>
+          <li><strong>"Before" is rebuilt, not a screenshot.</strong> It copies the replies I saw, with the store details replaced by fictional ones. Some chats are shortened.</li>
+          <li><strong>Prices are fictional.</strong> The price gap in screen 1 copies the kind of gap I saw, not the real numbers.</li>
+          <li><strong>Dashboard numbers are examples.</strong> I have no access to Loops data.</li>
+          <li><strong>Nothing works for real.</strong> No AI runs, nothing is saved, bought or sent.</li>
+        </ul>
+        <h3>Please note</h3>
+        <ul class="disclaimer__list">
+          <li><strong>Names and marks.</strong> "Loops" and other names belong to their owners. I use them only to say which product this concept is about. No logos are used; the wordmark is plain text.</li>
+          <li><strong>Privacy.</strong> This page has no cookies, no analytics and no tracking. Fonts load from Google Fonts.</li>
+          <li><strong>Corrections.</strong> If something here is wrong or out of date, or you want it changed or removed, contact me. I will correct it quickly.</li>
+        </ul>
+      </div>
+      <div class="disclaimer__tip">
+        <span class="disclaimer__chip" aria-hidden="true">Example</span>
+        <p><strong>A soft blue glow means you can click it.</strong> Turn the glow off with "Hints". Switch screens and Before / After in the bar at the top.</p>
+      </div>
+      <div class="disclaimer__footer">
+        <span class="disclaimer__contact"><a href="loops_agent_review_Max_Alexandrov.pdf" target="_blank" rel="noopener">Read the review (PDF)<span class="visually-hidden">, opens in a new tab</span></a><br><a href="https://codexlab.vip/#contact" target="_blank" rel="noopener">Contact me on codexlab.vip<span class="visually-hidden">, opens in a new tab</span></a></span>
+        <button type="button" class="button button--primary disclaimer__accept" data-action="accept-disclaimer">I understand, view the concept</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=20261209d"></script>
+</body>
+</html>

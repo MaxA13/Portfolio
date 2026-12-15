@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /prototypes/*.pdf$
 Disallow: /prototypes/*/assets/
+Disallow: /img/games/phosphor-glitch/
 
 Sitemap: https://codexlab.vip/sitemap.xml

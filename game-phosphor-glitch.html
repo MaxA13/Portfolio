@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phosphor Glitch – Released Slot Case Study | Max Alexandrov</title>
+    <!-- Unlisted case: kept out of search engines and the sitemap (Max, 2026-12-15). -->
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="description" content="Phosphor Glitch: a 5×4 arcade slot I designed with my studio Ninth Reel, from the first sketch to release on Stake. 18+.">
+    <meta name="author" content="Max Alexandrov">
+    <link rel="icon" type="image/svg+xml" href="img/logo/codexlab-mark.svg">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        neutral: { 950: '#0a0a0a', 900: '#171717', 800: '#262626', 700: '#404040', 400: '#a3a3a3', 300: '#d4d4d4' },
+                        /* Phosphor Glitch palette: phosphor green = the CRT, magenta = the Glitch, amber = coins and Hard Mode */
+                        brand: { 300: '#9AF7BF', 400: '#4BE88A', 500: '#22C96B', 600: '#18A055', 700: '#0F6B39', 900: '#062614' },
+                        glitch: '#FF3FA4',
+                        amber: '#F2B33D',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/games.css" rel="stylesheet">
+    <style>
+        body { background-color: #050806; }
+        .shot { image-rendering: auto; }
+        .age-ring { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 2.25rem; height: 2.25rem; border: 2px solid #F2B33D; border-radius: 9999px; color: #F2B33D; font-weight: 800; font-size: 0.75rem; }
+    </style>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="c5802c43-19a1-4467-8fc4-cff970abae1f" data-domains="codexlab.vip"></script>
+</head>
+
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-4 py-4 bg-[#050806]/80 backdrop-blur-md border-b border-neutral-800/50 sm:px-12 reveal">
+        <a href="games.html" class="group flex items-center gap-2 text-sm font-medium text-neutral-400 transition-all hover:text-white">
+            <i data-feather="arrow-left" class="h-4 w-4 transition-transform group-hover:-translate-x-1"></i>
+            Game Design
+        </a>
+        <div class="flex items-center gap-6">
+            <span class="hidden sm:inline-flex items-center gap-2 text-sm font-medium text-amber"><span class="age-ring" style="width:1.75rem;height:1.75rem;font-size:0.65rem">18+</span> Real-money game</span>
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="img/logo/codexlab-mark.svg" alt="CodexLab logo" class="h-8 w-8">
+                <span class="font-semibold text-white tracking-wide text-sm hidden md:block">Codex<span class="font-normal text-neutral-400">Lab</span></span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="relative flex w-full flex-col items-center gap-10 px-4 pt-24 pb-12 md:gap-16 md:px-8 md:pt-32 md:pb-20 lg:pb-24 lg:pt-36 overflow-hidden">
+
+        <!-- Ambient background glows -->
+        <div class="fixed inset-0 z-0 bg-grid pointer-events-none opacity-30"></div>
+        <div class="absolute right-[-10%] top-[5%] z-0 h-96 w-96 rounded-full bg-brand-500/15 blur-[100px] pointer-events-none"></div>
+        <div class="absolute left-[-10%] top-[40%] z-0 h-72 w-72 rounded-full bg-glitch/10 blur-[80px] pointer-events-none"></div>
+
+        <!-- Hero -->
+        <div class="reveal relative z-10 flex w-full max-w-5xl flex-col items-center gap-5 text-center">
+            <div class="flex flex-wrap items-center justify-center gap-2">
+                <span class="inline-flex items-center gap-1 rounded-full bg-brand-500/10 px-3 py-1 text-sm font-medium text-brand-400 border border-brand-500/20">Game case study · Released slot</span>
+                <span class="inline-flex items-center gap-2 rounded-full border border-amber/40 bg-amber/10 px-3 py-1 text-sm font-semibold text-amber">18+</span>
+            </div>
+            <h1 class="sr-only">Phosphor Glitch: a released arcade slot</h1>
+            <img src="img/games/phosphor-glitch/logo.webp" alt="Phosphor Glitch logo" class="w-full max-w-lg" width="730" height="260">
+            <p class="w-full max-w-2xl text-base leading-relaxed text-neutral-300 md:text-lg">
+                A 5×4 arcade slot I made with my studio, Ninth Reel. I took it from the first sketch to release: it passed Stake Engine review and has been live on Stake since 11 December 2026.
+            </p>
+        </div>
+
+        <!-- Responsible gambling notice -->
+        <div class="reveal relative z-10 flex w-full max-w-5xl items-start gap-4 rounded-2xl border border-amber/30 bg-amber/5 p-5 text-left md:items-center">
+            <span class="age-ring">18+</span>
+            <p class="text-sm leading-relaxed text-neutral-300">
+                Phosphor Glitch is a real-money game for adults. This page shows my design work only: you can't play or bet here.
+                Stake is not available in every country. Gambling can be addictive. If it stops being fun, get help from
+                <a href="https://www.gamblingtherapy.org" target="_blank" rel="noopener" class="font-semibold text-white underline decoration-amber/60 underline-offset-2 hover:decoration-amber">Gambling Therapy</a> or
+                <a href="https://www.gambleaware.org" target="_blank" rel="noopener" class="font-semibold text-white underline decoration-amber/60 underline-offset-2 hover:decoration-amber">GambleAware</a>.
+            </p>
+        </div>
+
+        <!-- Cover -->
+        <div class="reveal relative z-10 w-full max-w-5xl overflow-hidden rounded-2xl border border-brand-500/30 bg-black shadow-[0_0_60px_rgba(34,201,107,0.15)]">
+            <img src="img/games/phosphor-glitch/base-game.jpg" alt="Phosphor Glitch base game: a 5×4 grid of pixel-art symbols on a green CRT screen, with the win counter, balance, bet and spin button" class="shot zoomable w-full cursor-zoom-in" width="1600" height="900">
+            <div class="absolute top-4 right-4 rounded bg-black/60 backdrop-blur-sm px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-white border border-white/10">Base game · demo credits</div>
+        </div>
+
+        <!-- At a glance -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-700 bg-neutral-800 shadow-sm"><i data-feather="grid" class="h-5 w-5 text-neutral-300"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">At a glance</h2>
+            </div>
+            <div class="grid w-full grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
+                <div class="reveal flex flex-col items-center justify-center gap-2 rounded-xl border border-neutral-700 bg-neutral-800/50 backdrop-blur-sm p-6 text-center transition-all duration-300 hover:scale-105 hover:bg-neutral-800 hover:border-neutral-600">
+                    <span class="text-3xl font-bold tracking-tight text-brand-400 md:text-4xl">5×4</span>
+                    <span class="text-sm text-neutral-400">reels and rows, 20 paylines</span>
+                </div>
+                <div class="reveal delay-100 flex flex-col items-center justify-center gap-2 rounded-xl border border-neutral-700 bg-neutral-800/50 backdrop-blur-sm p-6 text-center transition-all duration-300 hover:scale-105 hover:bg-neutral-800 hover:border-neutral-600">
+                    <span class="text-3xl font-bold tracking-tight text-brand-400 md:text-4xl">96.50%</span>
+                    <span class="text-sm text-neutral-400">RTP in every bet mode</span>
+                </div>
+                <div class="reveal delay-200 flex flex-col items-center justify-center gap-2 rounded-xl border border-neutral-700 bg-neutral-800/50 backdrop-blur-sm p-6 text-center transition-all duration-300 hover:scale-105 hover:bg-neutral-800 hover:border-neutral-600">
+                    <span class="text-3xl font-bold tracking-tight text-glitch md:text-4xl">10,000×</span>
+                    <span class="text-sm text-neutral-400">max win</span>
+                </div>
+                <div class="reveal delay-300 flex flex-col items-center justify-center gap-2 rounded-xl border border-neutral-700 bg-neutral-800/50 backdrop-blur-sm p-6 text-center transition-all duration-300 hover:scale-105 hover:bg-neutral-800 hover:border-neutral-600">
+                    <span class="text-3xl font-bold tracking-tight text-amber md:text-4xl">0</span>
+                    <span class="text-sm text-neutral-400">AI-generated images: all art is drawn in code</span>
+                </div>
+            </div>
+            <div class="reveal grid w-full gap-4 md:grid-cols-3">
+                <div class="rounded-xl border border-neutral-800 bg-neutral-900/60 p-5">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500">Role</p>
+                    <p class="mt-1 text-neutral-300">Founder and art director: concept, world, UX, game UI, art direction and release</p>
+                </div>
+                <div class="rounded-xl border border-neutral-800 bg-neutral-900/60 p-5">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500">Tools</p>
+                    <p class="mt-1 text-neutral-300">Stake Engine math and web SDKs, an AI-assisted code pipeline, a pixel art kit drawn in code</p>
+                </div>
+                <div class="rounded-xl border border-neutral-800 bg-neutral-900/60 p-5">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500">Type</p>
+                    <p class="mt-1 text-neutral-300">Real-money video slot for Stake, landscape and portrait, every currency</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- The world -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6 pt-8">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-700 bg-neutral-800 shadow-sm"><i data-feather="monitor" class="h-5 w-5 text-neutral-300"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">The world</h2>
+            </div>
+            <div class="reveal grid w-full items-center gap-6 md:grid-cols-2">
+                <div class="flex flex-col gap-4 text-neutral-300 leading-relaxed">
+                    <p>Somewhere in a dead mall, one arcade cabinet never switched off. Its CRT still hums green, and inside it lives the Glitch: a monster made of broken pixels that eats its way across the reels.</p>
+                    <p>I wanted the whole game to feel like that one cabinet. The screen bends like old glass, the background is a living field of terminal characters, and every symbol is pixel art on one fixed palette of 16 colours. The music and the sound effects come from a small chiptune synth, also written in code.</p>
+                </div>
+                <div class="overflow-hidden rounded-2xl border border-neutral-800">
+                    <img src="img/games/phosphor-glitch/cover.jpg" alt="Phosphor Glitch title screen: the green PHOSPHOR and magenta GLITCH logo over a field of glowing terminal characters" class="shot zoomable w-full cursor-zoom-in" loading="lazy" width="1600" height="900">
+                </div>
+            </div>
+        </div>
+
+        <!-- How it plays -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6 pt-8">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-brand-500/20 bg-brand-500/10 shadow-sm"><i data-feather="zap" class="h-5 w-5 text-brand-400"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">How it plays</h2>
+            </div>
+            <div class="grid w-full gap-6 md:grid-cols-3">
+                <div class="reveal flex flex-col gap-4 rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5">
+                    <img src="img/games/phosphor-glitch/walking-glitch.jpg" alt="Two magenta Glitch wilds with ×1 badges on the reels during the Bonus Stage, with the LEVEL meter on the left" class="shot zoomable w-full rounded-xl cursor-zoom-in" loading="lazy" width="1600" height="900">
+                    <h3 class="text-xl font-semibold tracking-tight text-white">Walking Glitch</h3>
+                    <p class="text-sm leading-relaxed text-neutral-300">When a Glitch wild lands, it locks and gives a free respin. On each respin it walks one reel to the left. When two Glitches meet, their multipliers add up.</p>
+                </div>
+                <div class="reveal delay-100 flex flex-col gap-4 rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5">
+                    <img src="img/games/phosphor-glitch/bonus-trigger.jpg" alt="Five gold 9 coins land with target brackets and the BONUS STAGE! title appears at the top" class="shot zoomable w-full rounded-xl cursor-zoom-in" loading="lazy" width="1600" height="900">
+                    <h3 class="text-xl font-semibold tracking-tight text-white">Bonus Stage</h3>
+                    <p class="text-sm leading-relaxed text-neutral-300">Three or more coins start 10 free spins. Every Glitch that walks off the board fills the LEVEL meter, and each LEVEL raises a multiplier that stays to the end. Levels 3, 6 and 9 give a 1UP with extra spins.</p>
+                </div>
+                <div class="reveal delay-200 flex flex-col gap-4 rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5">
+                    <img src="img/games/phosphor-glitch/bonus-title.jpg" alt="The BONUS STAGE title plate with 10 spins, over a flood of green terminal glyphs" class="shot zoomable w-full rounded-xl cursor-zoom-in" loading="lazy" width="1600" height="900">
+                    <h3 class="text-xl font-semibold tracking-tight text-white">Hard Mode</h3>
+                    <p class="text-sm leading-relaxed text-neutral-300">For players who want to skip the warm-up, Hard Mode starts the Bonus Stage at LEVEL 3, on its own amber stage. A pixel flood with the stage name carries the player between modes.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Screens -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6 pt-8">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-700 bg-neutral-800 shadow-sm"><i data-feather="layout" class="h-5 w-5 text-neutral-300"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">One game, two layouts</h2>
+            </div>
+            <p class="reveal max-w-3xl text-neutral-400">Most players open a slot on a phone, so portrait had to be a real layout, not a shrunk desktop. Both layouts share the same board, symbols and win logic. Only the controls move.</p>
+            <div class="reveal grid w-full items-start gap-6 md:grid-cols-[1fr_2fr]">
+                <div class="relative overflow-hidden rounded-2xl border border-neutral-800 bg-black">
+                    <img src="img/games/phosphor-glitch/portrait.jpg" alt="Phosphor Glitch in portrait: Buy bonus on top, the 5×4 board, the win counter, balance and bet, then Auto, Spin and Turbo at the bottom" class="shot zoomable w-full cursor-zoom-in" loading="lazy" width="600" height="1067">
+                    <div class="absolute top-4 right-4 rounded bg-black/60 backdrop-blur-sm px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-white border border-white/10">Portrait</div>
+                </div>
+                <div class="flex flex-col gap-6">
+                    <div class="relative overflow-hidden rounded-2xl border border-neutral-800 bg-black">
+                        <img src="img/games/phosphor-glitch/buy-menu.jpg" alt="The Buy bonus menu: Bonus Stage for 140× bet and Hard Mode for 275× bet, with RTP 96.50% and max win 10,000× in the footer" class="shot zoomable w-full cursor-zoom-in" loading="lazy" width="1600" height="900">
+                        <div class="absolute top-4 right-4 rounded bg-black/60 backdrop-blur-sm px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-white border border-white/10">Buy bonus</div>
+                    </div>
+                    <div class="relative overflow-hidden rounded-2xl border border-neutral-800 bg-black">
+                        <img src="img/games/phosphor-glitch/buy-confirm.jpg" alt="The confirm step: Buy Bonus Stage? with the price in the player's currency, the cost as 140× bet, and No or Yes, buy buttons" class="shot zoomable w-full cursor-zoom-in" loading="lazy" width="1600" height="900">
+                        <div class="absolute top-4 right-4 rounded bg-black/60 backdrop-blur-sm px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-white border border-white/10">Confirm step</div>
+                    </div>
+                </div>
+            </div>
+            <p class="reveal text-sm text-neutral-500">Screenshots come from the free demo with play credits ("FUN"). On Stake, the game shows the player's own currency.</p>
+        </div>
+
+        <!-- Design for players -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6 pt-8">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-amber/20 bg-amber/10 shadow-sm"><i data-feather="shield" class="h-5 w-5 text-amber"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">Designed to be fair to players</h2>
+            </div>
+            <p class="reveal max-w-3xl text-neutral-400">A slot can easily push people to play longer than they want. I set a few rules for this game and kept them in every screen.</p>
+            <ul class="reveal grid w-full grid-cols-1 gap-3 text-sm text-neutral-300 md:grid-cols-2">
+                <li class="flex gap-3"><i data-feather="check" class="mt-0.5 h-4 w-4 flex-shrink-0 text-amber"></i><span><span class="font-semibold text-white">No fake "so close" moments.</span> When a bonus nearly lands and misses, the screen calms down quietly. There is no near-miss text to pull the player into one more spin.</span></li>
+                <li class="flex gap-3"><i data-feather="check" class="mt-0.5 h-4 w-4 flex-shrink-0 text-amber"></i><span><span class="font-semibold text-white">The real price before every buy.</span> Both bonus buys and autoplay have a confirm step that shows the cost in the player's currency and as a multiple of the bet.</span></li>
+                <li class="flex gap-3"><i data-feather="check" class="mt-0.5 h-4 w-4 flex-shrink-0 text-amber"></i><span><span class="font-semibold text-white">Safe flashing.</span> Every blink in the game shares one limit, 3 flashes per second, from WCAG 2.3.1, so the CRT look never becomes a seizure risk.</span></li>
+                <li class="flex gap-3"><i data-feather="check" class="mt-0.5 h-4 w-4 flex-shrink-0 text-amber"></i><span><span class="font-semibold text-white">An off switch for the effect.</span> Players who don't want the curved, scanlined screen can turn the CRT effect off in Settings. The game reads the same either way.</span></li>
+                <li class="flex gap-3"><i data-feather="check" class="mt-0.5 h-4 w-4 flex-shrink-0 text-amber"></i><span><span class="font-semibold text-white">Numbers you can read.</span> The win value is twice the size of balance and bet, and every line win flies into it, so the player always knows what they won and what they have.</span></li>
+                <li class="flex gap-3"><i data-feather="check" class="mt-0.5 h-4 w-4 flex-shrink-0 text-amber"></i><span><span class="font-semibold text-white">Math you can check.</span> Every bet mode was simulated and verified before release, with the same 96.50% RTP in each mode.</span></li>
+            </ul>
+        </div>
+
+        <!-- From rejection to release -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6 pt-8">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-brand-500/20 bg-brand-500/10 shadow-sm"><i data-feather="flag" class="h-5 w-5 text-brand-400"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">From rejection to release</h2>
+            </div>
+            <p class="reveal max-w-3xl text-neutral-400">The first review said no. That was the most useful part of the project.</p>
+            <ol class="reveal relative flex w-full flex-col gap-5 border-l border-neutral-800 pl-6">
+                <li class="relative"><span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-neutral-600"></span><p class="text-sm font-semibold text-brand-400">5–6 December</p><p class="mt-1 text-neutral-300">I set up the Stake Engine SDKs, wrote the design document, then simulated and locked the math.</p></li>
+                <li class="relative"><span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-neutral-600"></span><p class="text-sm font-semibold text-brand-400">7 December</p><p class="mt-1 text-neutral-300">I submitted the game. Stake's reviewers didn't publish it, with one tag: "Low quality assets". The math and the code were fine. The art read as generic at a glance.</p></li>
+                <li class="relative"><span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-glitch"></span><p class="text-sm font-semibold text-glitch">7–9 December</p><p class="mt-1 text-neutral-300">I explored new symbol sets, then went back to the original one, which was the strongest, and refined it instead: clearer shapes, symbol animations, a new hit for the Glitch and new listing art.</p></li>
+                <li class="relative"><span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-brand-400"></span><p class="text-sm font-semibold text-brand-400">10 December</p><p class="mt-1 text-neutral-300">I resubmitted. The game passed review the same day.</p></li>
+                <li class="relative"><span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-brand-400 shadow-[0_0_12px_rgba(75,232,138,0.8)]"></span><p class="text-sm font-semibold text-brand-400">11 December</p><p class="mt-1 text-neutral-300">Phosphor Glitch went live on Stake.</p></li>
+            </ol>
+        </div>
+
+        <!-- Studio -->
+        <div class="reveal relative z-10 flex w-full max-w-5xl flex-col gap-4 rounded-2xl border border-neutral-800 bg-neutral-900/60 p-6 md:flex-row md:items-center md:justify-between md:p-8">
+            <div class="flex flex-col gap-2">
+                <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500">Made at</p>
+                <h3 class="text-xl font-semibold tracking-tight text-white md:text-2xl">Ninth Reel</h3>
+                <p class="max-w-2xl text-neutral-300">My independent slot studio. We make slot games for Stake Engine, each with its own world, art and math. Phosphor Glitch is our first release, and three more titles are in production.</p>
+            </div>
+            <div class="flex flex-shrink-0 flex-col items-start gap-3 md:items-end">
+                <a href="https://ninthreel.com/#games" target="_blank" rel="noopener" data-umami-event="Studio demo" data-umami-event-page="game-phosphor-glitch" class="inline-flex items-center gap-2 rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold text-neutral-950 transition-all hover:shadow-[0_0_30px_rgba(34,201,107,0.5)] hover:-translate-y-0.5">
+                    <i data-feather="play" class="h-4 w-4"></i> Try the free demo
+                </a>
+                <p class="text-xs text-neutral-500 md:text-right">On ninthreel.com, 18+. Play credits only, no real money.</p>
+                <a href="https://ninthreel.com" target="_blank" rel="noopener" data-umami-event="Studio site" data-umami-event-page="game-phosphor-glitch" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-400 hover:text-white">
+                    ninthreel.com <i data-feather="arrow-up-right" class="h-4 w-4"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Call to action -->
+        <div class="reveal relative z-10 flex w-full max-w-5xl flex-col items-center gap-6 border-t border-neutral-800 pt-12 text-center">
+            <h2 class="text-2xl font-semibold tracking-tight text-white md:text-3xl">Building a game and need UX, UI or a studio partner?</h2>
+            <a href="index.html#contact" data-umami-event="Get in touch" data-umami-event-page="game-phosphor-glitch" class="group inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-neutral-950 transition-all hover:bg-neutral-200 hover:-translate-y-0.5">
+                Get in touch <i data-feather="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i>
+            </a>
+        </div>
+
+        <!-- Responsible gambling footer (same notices as the Ninth Reel site) -->
+        <footer class="relative z-10 flex w-full max-w-5xl flex-col items-center gap-3 border-t border-neutral-800 pt-8 text-center text-xs leading-relaxed text-neutral-500 sm:flex-row sm:text-left">
+            <span class="age-ring">18+</span>
+            <p>Play responsibly. Gambling can be addictive. Need help? <a href="https://www.gamblingtherapy.org" target="_blank" rel="noopener" class="text-neutral-300 underline underline-offset-2 hover:text-white">Gambling Therapy</a> · <a href="https://www.gambleaware.org" target="_blank" rel="noopener" class="text-neutral-300 underline underline-offset-2 hover:text-white">GambleAware</a><br>Stake is not available in every country. Phosphor Glitch © 2026 Ninth Reel.</p>
+        </footer>
+
+    </div>
+
+    <script src="js/games.js"></script>
+</body>
+
+</html>

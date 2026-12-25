@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shellbreak – Voxel Action Game Case Study | Max Alexandrov</title>
+    <!-- SEO -->
+    <meta name="description" content="A free voxel action game for the browser, made at my studio Ninth Reel: camera, menus, phone controls and world design, from first test to release in ten days.">
+    <link rel="canonical" href="https://codexlab.vip/game-shellbreak.html">
+    <meta name="author" content="Max Alexandrov">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CodexLab">
+    <meta property="og:title" content="Shellbreak – Voxel Action Game Case Study | Max Alexandrov">
+    <meta property="og:description" content="A free voxel action game for the browser, made at my studio Ninth Reel: camera, menus, phone controls and world design, from first test to release in ten days.">
+    <meta property="og:url" content="https://codexlab.vip/game-shellbreak.html">
+    <meta property="og:image" content="https://codexlab.vip/img/games/shellbreak/share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shellbreak – Voxel Action Game Case Study | Max Alexandrov">
+    <meta name="twitter:description" content="A free voxel action game for the browser, made at my studio Ninth Reel: camera, menus, phone controls and world design, from first test to release in ten days.">
+    <meta name="twitter:image" content="https://codexlab.vip/img/games/shellbreak/share.jpg">
+    <!-- /SEO -->
+    <link rel="icon" type="image/svg+xml" href="img/logo/codexlab-mark.svg">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        neutral: { 950: '#0a0a0a', 900: '#171717', 800: '#262626', 700: '#404040', 400: '#a3a3a3', 300: '#d4d4d4' },
+                        /* Shellbreak palette: teal = the shell, yellow = contracts and actions */
+                        brand: { 300: '#8FEBDD', 400: '#4FD8C4', 500: '#3ECDB8', 600: '#2A9D8E', 700: '#1C6F66', 900: '#0B2B2A' },
+                        contract: '#F5C026',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/games.css" rel="stylesheet">
+    <style>
+        body { background-color: #070a14; }
+    </style>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="c5802c43-19a1-4467-8fc4-cff970abae1f" data-domains="codexlab.vip"></script>
+</head>
+
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-4 py-4 bg-[#070a14]/80 backdrop-blur-md border-b border-neutral-800/50 sm:px-12 reveal">
+        <a href="index.html#work" class="group flex items-center gap-2 text-sm font-medium text-neutral-400 transition-all hover:text-white">
+            <i data-feather="arrow-left" class="h-4 w-4 transition-transform group-hover:-translate-x-1"></i>
+            All work
+        </a>
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="img/logo/codexlab-mark.svg" alt="CodexLab logo" class="h-8 w-8">
+            <span class="font-semibold text-white tracking-wide text-sm hidden md:block">Codex<span class="font-normal text-neutral-400">Lab</span></span>
+        </a>
+    </nav>
+
+    <div class="relative flex w-full flex-col items-center gap-10 px-4 pt-24 pb-12 md:gap-16 md:px-8 md:pt-32 md:pb-20 lg:pb-24 lg:pt-36 overflow-hidden">
+
+        <!-- Ambient background glows -->
+        <div class="fixed inset-0 z-0 bg-grid pointer-events-none opacity-30"></div>
+        <div class="absolute right-[-10%] top-[5%] z-0 h-96 w-96 rounded-full bg-brand-500/15 blur-[100px] pointer-events-none"></div>
+        <div class="absolute left-[-10%] top-[40%] z-0 h-72 w-72 rounded-full bg-contract/10 blur-[80px] pointer-events-none"></div>
+
+        <!-- Hero -->
+        <div class="reveal relative z-10 flex w-full max-w-5xl flex-col items-center gap-5 text-center">
+            <div class="flex flex-wrap items-center justify-center gap-2">
+                <span class="inline-flex items-center gap-1 rounded-full bg-brand-500/10 px-3 py-1 text-sm font-medium text-brand-400 border border-brand-500/20">Case study · Game design</span>
+                <span class="inline-flex items-center gap-2 rounded-full border border-contract/40 bg-contract/10 px-3 py-1 text-sm font-semibold text-contract"><span class="h-2 w-2 rounded-full bg-contract"></span>Live game</span>
+            </div>
+            <h1 class="text-3xl font-bold leading-tight tracking-tight text-white md:text-5xl">Shellbreak: a voxel action game you can play in your browser</h1>
+            <p class="w-full max-w-2xl text-base leading-relaxed text-neutral-300 md:text-lg">
+                Two contract mercs, one flooded city, and walls that break apart shot by shot. I made it at my studio, Ninth Reel, and took it from a first test to a public release in ten days.
+            </p>
+            <a href="https://ninthreel.itch.io/shellbreak" target="_blank" rel="noopener" data-umami-event="Play Shellbreak" data-umami-event-place="hero" class="group inline-flex items-center justify-center gap-2 rounded-full bg-brand-500 px-7 py-3 text-sm font-semibold text-neutral-950 transition-all hover:bg-brand-400 hover:-translate-y-0.5"><i data-feather="play" class="h-4 w-4"></i> Play free on itch.io</a>
+            <p class="text-xs text-neutral-500">Desktop and phone. No download, no sign-up.</p>
+        </div>
+
+        <!-- Cover -->
+        <div class="reveal relative z-10 w-full max-w-5xl overflow-hidden rounded-2xl border border-brand-500/30 bg-black shadow-[0_0_60px_rgba(62,205,184,0.15)]">
+            <img src="img/games/shellbreak/cover.jpg" alt="Shellbreak title art: a glowing teal voxel cube cracks open above a rainy night city, with the logo in teal and yellow pixel letters" class="zoomable w-full cursor-zoom-in" width="1600" height="900">
+        </div>
+
+        <!-- At a glance -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6 pt-8">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-700 bg-neutral-800 shadow-sm"><i data-feather="grid" class="h-5 w-5 text-neutral-300"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">At a glance</h2>
+            </div>
+            <div class="grid w-full grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
+                <div class="reveal  flex flex-col items-center justify-center gap-2 rounded-xl border border-neutral-700 bg-neutral-800/50 backdrop-blur-sm p-6 text-center transition-all duration-300 hover:scale-105 hover:bg-neutral-800 hover:border-neutral-600">
+                    <span class="text-3xl font-bold tracking-tight text-brand-400 md:text-4xl">9</span>
+                    <span class="text-sm text-neutral-400">missions, from a data centre to orbit</span>
+                </div>
+                <div class="reveal delay-100 flex flex-col items-center justify-center gap-2 rounded-xl border border-neutral-700 bg-neutral-800/50 backdrop-blur-sm p-6 text-center transition-all duration-300 hover:scale-105 hover:bg-neutral-800 hover:border-neutral-600">
+                    <span class="text-3xl font-bold tracking-tight text-brand-400 md:text-4xl">4</span>
+                    <span class="text-sm text-neutral-400">operators to pick from</span>
+                </div>
+                <div class="reveal delay-200 flex flex-col items-center justify-center gap-2 rounded-xl border border-neutral-700 bg-neutral-800/50 backdrop-blur-sm p-6 text-center transition-all duration-300 hover:scale-105 hover:bg-neutral-800 hover:border-neutral-600">
+                    <span class="text-3xl font-bold tracking-tight text-contract md:text-4xl">1.5 MB</span>
+                    <span class="text-sm text-neutral-400">for the whole game</span>
+                </div>
+                <div class="reveal delay-300 flex flex-col items-center justify-center gap-2 rounded-xl border border-neutral-700 bg-neutral-800/50 backdrop-blur-sm p-6 text-center transition-all duration-300 hover:scale-105 hover:bg-neutral-800 hover:border-neutral-600">
+                    <span class="text-3xl font-bold tracking-tight text-contract md:text-4xl">0</span>
+                    <span class="text-sm text-neutral-400">image or sound files: art and music are made in code</span>
+                </div>
+            </div>
+            <div class="reveal grid w-full gap-4 md:grid-cols-3">
+                <div class="rounded-xl border border-neutral-800 bg-neutral-900/60 p-5">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500">Role</p>
+                    <p class="mt-1 text-neutral-300">Founder and art director: concept, world, game UX and UI, art direction and release</p>
+                </div>
+                <div class="rounded-xl border border-neutral-800 bg-neutral-900/60 p-5">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500">Tools</p>
+                    <p class="mt-1 text-neutral-300">TypeScript and three.js, with code written by AI under my direction</p>
+                </div>
+                <div class="rounded-xl border border-neutral-800 bg-neutral-900/60 p-5">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500">Type</p>
+                    <p class="mt-1 text-neutral-300">Free single-player action game for desktop and phone</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- The world -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6 pt-8">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-700 bg-neutral-800 shadow-sm"><i data-feather="map" class="h-5 w-5 text-neutral-300"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">The world</h2>
+            </div>
+            <div class="reveal grid w-full items-center gap-6 md:grid-cols-2">
+                <div class="relative overflow-hidden rounded-2xl border border-neutral-800 bg-black">
+                    <img src="img/games/shellbreak/map.webp" alt="The contract map: a voxel sea with a night city, a desert factory, islands, a cargo ship and an orbit base" class="zoomable w-full cursor-zoom-in" loading="lazy" width="1366" height="768">
+                </div>
+                <div class="flex flex-col gap-3">
+                    <h3 class="text-xl font-semibold tracking-tight text-white md:text-2xl">Vantara, 2089</h3>
+                    <p class="leading-relaxed text-neutral-300">Glass towers above, a flooded city below. People keep their minds on a coin-sized core and rent bodies called shells. You lead a crew of contract mercs with three missing years of memory, and every job tells you a bit more about who took them. The map is the mission menu: each contract is a real place on it.</p>
+                </div>
+            </div>
+            <p class="reveal max-w-3xl text-neutral-400">The shell idea also sets the tone. There is no blood in the game: a broken body falls apart into blocks, sparks and coolant.</p>
+        </div>
+
+        <!-- How it plays -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6 pt-8">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-brand-500/20 bg-brand-500/10 shadow-sm"><i data-feather="zap" class="h-5 w-5 text-brand-400"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">How it plays</h2>
+            </div>
+            <div class="grid w-full gap-6 md:grid-cols-3">
+                <div class="reveal  flex flex-col gap-4 rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5">
+                    <img src="img/games/shellbreak/play.webp" alt="Two mercs on a night street while a van explodes into orange and white blocks" class="zoomable aspect-video w-full rounded-xl object-cover cursor-zoom-in" loading="lazy" width="1100" height="619">
+                    <h3 class="text-xl font-semibold tracking-tight text-white">Everything breaks</h3>
+                    <p class="text-sm leading-relaxed text-neutral-300">Fences, cars, walls and cover come apart block by block. If a door is locked, you can look for the key or make your own way in.</p>
+                </div>
+                <div class="reveal delay-100 flex flex-col gap-4 rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5">
+                    <img src="img/games/shellbreak/team.webp" alt="The team screen with four operators side by side: Breacher, Infiltrator, Marksman and Tech" class="zoomable aspect-video w-full rounded-xl object-cover cursor-zoom-in" loading="lazy" width="1312" height="738">
+                    <h3 class="text-xl font-semibold tracking-tight text-white">You and a buddy</h3>
+                    <p class="text-sm leading-relaxed text-neutral-300">You play one operator and the computer plays another. Each has their own weapon, skill and item, so the pair you pick changes how a mission goes.</p>
+                </div>
+                <div class="reveal delay-200 flex flex-col gap-4 rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5">
+                    <img src="img/games/shellbreak/flight.webp" alt="A grav craft flies down a desert canyon and shoots at scavenger bikes" class="zoomable aspect-video w-full rounded-xl object-cover cursor-zoom-in" loading="lazy" width="1280" height="720">
+                    <h3 class="text-xl font-semibold tracking-tight text-white">A side job in the air</h3>
+                    <p class="text-sm leading-relaxed text-neutral-300">Between contracts you can fly a short escort run, scored in stars. The credits go to gear for the same team.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Design decisions -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6 pt-8">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-700 bg-neutral-800 shadow-sm"><i data-feather="compass" class="h-5 w-5 text-neutral-300"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">Decisions that shaped it</h2>
+            </div>
+            <div class="reveal flex max-w-3xl flex-col gap-3">
+                <h3 class="text-xl font-semibold tracking-tight text-white md:text-2xl">Turning the camera</h3>
+                <p class="leading-relaxed text-neutral-300">The first version looked straight down. It played fine, but walls were flat strips and the mercs were mostly hair. I put the same room in both views, side by side, and switched to isometric that evening. Now you can see what you're about to break.</p>
+            </div>
+            <div class="reveal grid w-full gap-6 md:grid-cols-2">
+                <div class="relative overflow-hidden rounded-2xl border border-neutral-800 bg-black">
+                    <img src="img/games/shellbreak/camera-top-down.webp" alt="The first version of the office seen from straight above" class="zoomable w-full cursor-zoom-in" loading="lazy" width="1280" height="720">
+                    <div class="absolute top-4 right-4 rounded bg-black/60 backdrop-blur-sm px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-white border border-white/10">Before</div>
+                </div>
+                <div class="relative overflow-hidden rounded-2xl border border-neutral-800 bg-black">
+                    <img src="img/games/shellbreak/camera-isometric.webp" alt="The same office and the same figures in the isometric view" class="zoomable w-full cursor-zoom-in" loading="lazy" width="1280" height="720">
+                    <div class="absolute top-4 right-4 rounded bg-black/60 backdrop-blur-sm px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-white border border-white/10">After</div>
+                </div>
+            </div>
+            <div class="reveal grid w-full items-center gap-6 md:grid-cols-2">
+                <div class="relative overflow-hidden rounded-2xl border border-neutral-800 bg-black">
+                    <img src="img/games/shellbreak/briefing.webp" alt="The mission briefing: goals on top, then step 1 with three ways in and step 2 with one large Start mission button" class="zoomable w-full cursor-zoom-in" loading="lazy" width="906" height="768">
+                </div>
+                <div class="flex flex-col gap-3">
+                    <h3 class="text-xl font-semibold tracking-tight text-white md:text-2xl">One clear next step</h3>
+                    <p class="leading-relaxed text-neutral-300">Menus in action games fill up fast. Each screen here has one large yellow button that moves you forward, and everything else stays small. The briefing is two numbered steps: pick how you go in, then go.</p>
+                </div>
+            </div>
+            <div class="reveal grid w-full items-center gap-6 md:grid-cols-2">
+                <div class="relative overflow-hidden rounded-2xl border border-neutral-800 bg-black">
+                    <img src="img/games/shellbreak/phone.webp" alt="Shellbreak on a phone: health on the left, and Boom, Ram and Charge buttons in two columns on the right" class="zoomable w-full cursor-zoom-in" loading="lazy" width="1688" height="780">
+                </div>
+                <div class="flex flex-col gap-3 md:order-first">
+                    <h3 class="text-xl font-semibold tracking-tight text-white md:text-2xl">Fixing it on a real phone</h3>
+                    <p class="leading-relaxed text-neutral-300">The phone layout looked fine on my computer. Then I played it on a real phone, and the buttons covered each other. I regrouped them into two columns by the right thumb and moved settings into the pause menu.</p>
+                </div>
+            </div>
+            <div class="reveal w-full rounded-2xl border border-contract/25 bg-contract/5 p-6">
+                <h3 class="text-xl font-semibold tracking-tight text-white">Cutting the intro</h3>
+                <p class="mt-2 max-w-3xl leading-relaxed text-neutral-300">I tried the opening story as a short film and as a motion comic. Both looked cheaper than the game itself, so I removed it on release day. Players now get to their first mission sooner.</p>
+            </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="relative z-10 flex w-full max-w-5xl flex-col items-start gap-6 pt-8">
+            <div class="reveal flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-brand-500/20 bg-brand-500/10 shadow-sm"><i data-feather="flag" class="h-5 w-5 text-brand-400"></i></div>
+                <h2 class="text-2xl font-semibold tracking-tight text-white">Ten days, start to release</h2>
+            </div>
+            <ol class="reveal relative flex w-full flex-col gap-5 border-l border-neutral-800 pl-6">
+                <li class="relative"><span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-neutral-600"></span><p class="text-sm font-semibold text-brand-400">16 December</p><p class="mt-1 text-neutral-300">First playable test: breakable walls, four operators and the switch to isometric.</p></li>
+                <li class="relative"><span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-neutral-600"></span><p class="text-sm font-semibold text-brand-400">17 December</p><p class="mt-1 text-neutral-300">The first missions, from a guarded city block to a cargo ship and a desert factory.</p></li>
+                <li class="relative"><span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-neutral-600"></span><p class="text-sm font-semibold text-brand-400">22–23 December</p><p class="mt-1 text-neutral-300">More missions, music made in code, gear and shop, and the voxel contract map.</p></li>
+                <li class="relative"><span class="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-brand-400 shadow-[0_0_12px_rgba(62,205,184,0.8)]"></span><p class="text-sm font-semibold text-brand-400">25 December</p><p class="mt-1 text-neutral-300">The ninth mission, the pause menu and the phone layout. Shellbreak went live on itch.io.</p></li>
+            </ol>
+            <p class="reveal max-w-3xl text-sm text-neutral-500">This is an early public version. I'm still tuning the balance and testing on more phones.</p>
+        </div>
+
+        <!-- Studio -->
+        <div class="reveal relative z-10 flex w-full max-w-5xl flex-col gap-4 rounded-2xl border border-neutral-800 bg-neutral-900/60 p-6 md:flex-row md:items-center md:justify-between md:p-8">
+            <div class="flex flex-col gap-2">
+                <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500">Made at</p>
+                <h3 class="text-xl font-semibold tracking-tight text-white md:text-2xl">Ninth Reel</h3>
+                <p class="max-w-xl text-neutral-300">My independent game studio. Every game gets its own world, its own art and its own rules.</p>
+            </div>
+            <div class="flex flex-shrink-0 flex-col items-start gap-3 md:items-end">
+                <a href="https://ninthreel.itch.io/shellbreak" target="_blank" rel="noopener" data-umami-event="Play Shellbreak" data-umami-event-place="studio" class="group inline-flex items-center justify-center gap-2 rounded-full bg-brand-500 px-7 py-3 text-sm font-semibold text-neutral-950 transition-all hover:bg-brand-400 hover:-translate-y-0.5"><i data-feather="play" class="h-4 w-4"></i> Play free on itch.io</a>
+                <a href="https://ninthreel.com/shellbreak/" target="_blank" rel="noopener" data-umami-event="Studio site" data-umami-event-page="game-shellbreak" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-400 hover:text-white">Shellbreak on ninthreel.com <i data-feather="arrow-up-right" class="h-4 w-4"></i></a>
+            </div>
+        </div>
+
+        <!-- Call to action -->
+        <div class="reveal relative z-10 flex w-full max-w-5xl flex-col items-center gap-6 border-t border-neutral-800 pt-12 text-center">
+            <h2 class="text-2xl font-semibold tracking-tight text-white md:text-3xl">Building a game and need UX, UI or a studio partner?</h2>
+            <a href="index.html#contact" data-umami-event="Get in touch" data-umami-event-page="game-shellbreak" class="group inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-neutral-950 transition-all hover:bg-neutral-200 hover:-translate-y-0.5">
+                Get in touch <i data-feather="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i>
+            </a>
+        </div>
+
+    </div>
+
+    <script src="js/games.js"></script>
+</body>
+
+</html>
